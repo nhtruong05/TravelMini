@@ -1,0 +1,170 @@
+/* Travel Mini bus results — isolated from other pages */
+.bus-results-page {
+  --br-blue: #1769e8;
+  --br-blue-dark: #0b4fbd;
+  --br-navy: #102b52;
+  --br-muted: #667995;
+  --br-border: #e1e8f2;
+  --br-surface: #ffffff;
+  min-height: 100vh;
+  background: #f4f7fc;
+  color: #172b4d;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.bus-results-page * { box-sizing: border-box; }
+.bus-results-page a { text-decoration: none; }
+.bus-results-page button,
+.bus-results-page input,
+.bus-results-page select { font: inherit; }
+.bus-results-page .bus-header {
+  min-height: 76px; padding: 0 max(28px, calc((100% - 1220px) / 2));
+  display: flex; align-items: center; gap: 40px; background: #fff;
+  border-bottom: 1px solid #e8edf5; box-shadow: 0 2px 10px rgba(18,48,88,.025);
+  position: relative; z-index: 4;
+}
+.bus-results-page .bus-brand { display: inline-flex; gap: 11px; align-items: center; flex-shrink: 0; color: var(--br-navy); }
+.bus-results-page .bus-brand-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; color: #fff; font-size: 15px; font-weight: 900; letter-spacing: -.5px; background: linear-gradient(145deg,#2e8cff,#155eef); box-shadow: 0 7px 15px rgba(23,105,232,.22); }
+.bus-results-page .bus-brand > span:last-child { display: flex; flex-direction: column; gap: 3px; }
+.bus-results-page .bus-brand b { font-size: 15px; letter-spacing: .5px; }
+.bus-results-page .bus-brand small { color: #6c7e97; font-size: 11px; }
+.bus-results-page .bus-nav { display: flex; align-items: center; height: 76px; gap: 28px; }
+.bus-results-page .bus-nav a { color: #657791; font-size: 14px; font-weight: 650; height: 100%; display: inline-flex; align-items: center; position: relative; }
+.bus-results-page .bus-nav a:hover, .bus-results-page .bus-nav a.active { color: var(--br-blue); }
+.bus-results-page .bus-nav a.active:after { content: ""; height: 3px; background: var(--br-blue); border-radius: 4px 4px 0 0; position: absolute; bottom: 0; left: 0; right: 0; }
+.bus-results-page .bus-header-actions { margin-left: auto; }
+.bus-results-page .bus-button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 43px; border-radius: 11px; padding: 0 18px; border: 1px solid transparent; font-size: 13px; font-weight: 750; cursor: pointer; transition: transform .16s ease, box-shadow .16s ease, background .16s ease; }
+.bus-results-page .bus-button:hover { transform: translateY(-1px); }
+.bus-results-page .bus-button-outline { color: var(--br-blue); border-color: #d7e2f2; background: #fff; }
+.bus-results-page .bus-button-outline:hover { background: #f2f7ff; }
+.bus-results-page .bus-button-primary { color: #fff; background: linear-gradient(100deg,#2178f4,#155eef); box-shadow: 0 6px 14px rgba(21,94,239,.16); }
+.bus-results-page .bus-button-primary:hover { background: linear-gradient(100deg,#1769e8,#0a4ecb); box-shadow: 0 8px 18px rgba(21,94,239,.23); }
+.bus-results-page .bus-results-main { width: min(1220px, calc(100% - 48px)); margin: 25px auto 58px; min-width: 0; }
+.bus-results-page .bus-back-link { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 22px; color: #386eb8; font-size: 13px; font-weight: 700; }
+.bus-results-page .bus-back-link:hover { color: var(--br-blue-dark); }
+.bus-results-page .bus-results-heading { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; margin-bottom: 25px; }
+.bus-results-page .bus-results-heading-copy { min-width: 0; }
+.bus-results-page .bus-eyebrow { display: inline-block; margin-bottom: 8px; color: var(--br-blue); font-size: 10px; font-weight: 850; letter-spacing: 1.45px; }
+.bus-results-page .bus-results-heading h1 { margin: 0; color: var(--br-navy); font-size: clamp(27px,3vw,35px); line-height: 1.18; font-weight: 800; letter-spacing: -1.1px; }
+.bus-results-page .bus-results-heading p { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 13px 0 0; color: #6a7b94; font-size: 13px; line-height: 1.6; }
+.bus-results-page .bus-heading-route { color: #334968; font-weight: 700; }
+.bus-results-page .bus-heading-arrow { color: var(--br-blue); font-size: 17px; font-weight: 800; padding: 0 3px; }
+.bus-results-page .bus-heading-dot { color: #a7b3c4; margin: 0 2px; }
+.bus-results-page .bus-heading-date { color: #516882; font-weight: 650; }
+.bus-results-page .bus-result-count { display: flex; align-items: center; gap: 12px; padding: 13px 17px; min-height: 68px; border: 1px solid #dce8fb; border-radius: 15px; background: linear-gradient(135deg,#fff,#f3f8ff); color: var(--br-navy); }
+.bus-results-page .bus-result-count-icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; background: #e4efff; color: var(--br-blue); font-size: 25px; line-height: 1; }
+.bus-results-page .bus-result-count > span:last-child { display: flex; flex-direction: column; gap: 4px; }
+.bus-results-page .bus-result-count b { color: var(--br-navy); font-size: 14px; }
+.bus-results-page .bus-result-count small { color: #73839a; font-size: 11px; }
+.bus-results-page .bus-results-layout { display: grid; grid-template-columns: 275px minmax(0,1fr); align-items: start; gap: 22px; }
+.bus-results-page .bus-filter-panel { position: sticky; top: 18px; padding: 22px; margin: 0; border: 1px solid var(--br-border); border-radius: 17px; background: var(--br-surface); box-shadow: 0 5px 22px rgba(20,46,83,.04); }
+.bus-results-page .bus-filter-title { display: flex; align-items: center; gap: 10px; margin: 0 0 22px; }
+.bus-results-page .bus-filter-icon { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px; background: #edf4ff; color: var(--br-blue); font-size: 20px; }
+.bus-results-page .bus-filter-title > div { min-width: 0; flex: 1; }
+.bus-results-page .bus-filter-title h2 { margin: 0; color: var(--br-navy); font-size: 16px; font-weight: 800; }
+.bus-results-page .bus-filter-title small { display: block; margin-top: 4px; color: #8a98ac; font-size: 11px; }
+.bus-results-page .bus-filter-title button { border: 0; background: transparent; color: var(--br-blue); font-size: 11px; font-weight: 750; cursor: pointer; padding: 5px 0 5px 5px; }
+.bus-results-page .bus-filter-field { display: flex; flex-direction: column; gap: 8px; margin: 0 0 19px; color: #334964; font-size: 12px; font-weight: 750; }
+.bus-results-page .bus-filter-field input, .bus-results-page .bus-filter-field select,
+.bus-results-page .bus-price-filter input { width: 100%; min-width: 0; height: 43px; padding: 0 12px; border: 1px solid #dce4ef; border-radius: 10px; color: #263e5d; background: #fff; font-size: 12px; outline: none; transition: border .15s ease, box-shadow .15s ease; }
+.bus-results-page .bus-filter-field input:focus, .bus-results-page .bus-filter-field select:focus, .bus-results-page .bus-price-filter input:focus { border-color: #6ba0f8; box-shadow: 0 0 0 3px rgba(23,105,232,.1); }
+.bus-results-page .bus-filter-field select { appearance: auto; }
+.bus-results-page .bus-price-filter { margin: 0 0 19px; }
+.bus-results-page .bus-price-filter > span { display: block; margin-bottom: 8px; color: #334964; font-size: 12px; font-weight: 750; }
+.bus-results-page .bus-price-filter > div { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; }
+.bus-results-page .bus-price-filter input { padding: 0 9px; }
+.bus-results-page .bus-filter-note { margin-top: 4px; padding: 12px; border-radius: 11px; background: #f5f8fd; color: #73839a; font-size: 11px; line-height: 1.65; }
+.bus-results-page .bus-trip-list { display: grid; gap: 16px; min-width: 0; }
+.bus-results-page .bus-trip-card { min-width: 0; padding: 21px 23px 19px; margin: 0; overflow: hidden; border: 1px solid var(--br-border); border-radius: 17px; background: #fff; box-shadow: 0 5px 22px rgba(20,46,83,.045); transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease; }
+.bus-results-page .bus-trip-card:hover { border-color: #c7d9f7; box-shadow: 0 10px 28px rgba(20,65,130,.085); transform: translateY(-1px); }
+.bus-results-page .bus-trip-card-top { display: flex; align-items: center; gap: 12px; min-width: 0; margin-bottom: 21px; }
+.bus-results-page .bus-provider-avatar { display: grid; place-items: center; flex: 0 0 46px; width: 46px; height: 46px; border: 1px solid #dce9ff; border-radius: 14px; background: linear-gradient(145deg,#edf5ff,#e6efff); color: var(--br-blue); font-size: 14px; font-weight: 900; }
+.bus-results-page .bus-provider-info { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; }
+.bus-results-page .bus-provider-info b { color: var(--br-navy); font-size: 15px; font-weight: 800; }
+.bus-results-page .bus-provider-info span { color: #73839a; font-size: 11px; }
+.bus-results-page .bus-nearby-badge { display: inline-flex; align-items: center; gap: 5px; margin-left: auto; padding: 7px 10px; border: 1px solid #d5f2e0; border-radius: 999px; background: #effbf4; color: #16834a; font-size: 10px; font-weight: 750; white-space: nowrap; }
+.bus-results-page .bus-trip-route { display: grid; grid-template-columns: minmax(0,1fr) 145px minmax(0,1fr); align-items: center; gap: 12px; padding: 0 0 20px; border-bottom: 1px dashed #e1e8f1; }
+.bus-results-page .bus-trip-stop { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }
+.bus-results-page .bus-trip-stop strong { color: var(--br-navy); font-size: 27px; line-height: 1.15; font-weight: 850; letter-spacing: -.7px; font-variant-numeric: tabular-nums; }
+.bus-results-page .bus-trip-stop b { max-width: 100%; color: #314967; font-size: 12px; line-height: 1.45; font-weight: 750; overflow-wrap: anywhere; }
+.bus-results-page .bus-trip-stop small { color: #8997aa; font-size: 11px; line-height: 1.4; }
+.bus-results-page .bus-trip-stop-destination { align-items: flex-end; text-align: right; }
+.bus-results-page .bus-trip-duration { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; color: #8291a7; text-align: center; }
+.bus-results-page .bus-trip-duration small { font-size: 10px; line-height: 1.35; white-space: nowrap; }
+.bus-results-page .bus-route-track { display: flex; align-items: center; justify-content: center; width: 100%; color: #5890ee; }
+.bus-results-page .bus-route-track i { height: 1px; flex: 1; background: #b7cef5; }
+.bus-results-page .bus-route-track span { display: grid; place-items: center; width: 26px; height: 26px; margin: 0 4px; border: 1px solid #d8e7ff; border-radius: 50%; background: #f4f8ff; color: var(--br-blue); font-size: 13px; }
+.bus-results-page .bus-match-note { margin-top: 12px; padding: 10px 12px; border-radius: 9px; background: #f1f7ff; color: #486c9d; font-size: 11px; line-height: 1.55; }
+.bus-results-page .bus-trip-card-bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; padding-top: 18px; }
+.bus-results-page .bus-trip-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding-bottom: 5px; }
+.bus-results-page .bus-trip-meta > span { display: inline-flex; align-items: center; gap: 6px; color: #71829a; font-size: 10px; line-height: 1.4; }
+.bus-results-page .bus-meta-icon { display: inline-grid; place-items: center; width: 19px; height: 19px; border-radius: 6px; background: #f0f5fc; color: #5378b0; font-size: 10px; font-style: normal; }
+.bus-results-page .bus-trip-price { display: flex; flex-direction: column; align-items: flex-end; gap: 7px; flex-shrink: 0; }
+.bus-results-page .bus-trip-price small { color: #8190a5; font-size: 10px; }
+.bus-results-page .bus-trip-price strong { color: #ef6b2e; font-size: 22px; line-height: 1.2; font-weight: 850; letter-spacing: -.4px; font-variant-numeric: tabular-nums; }
+.bus-results-page .bus-trip-price .bus-button { min-width: 145px; margin-top: 3px; }
+.bus-results-page .bus-trip-price .bus-button span { font-size: 17px; line-height: 10px; }
+.bus-results-page .bus-state-panel { padding: 48px 25px; border: 1px solid var(--br-border); border-radius: 17px; background: #fff; box-shadow: 0 5px 22px rgba(20,46,83,.04); text-align: center; }
+.bus-results-page .bus-state-panel h2 { margin: 7px 0 9px; color: var(--br-navy); font-size: 20px; }
+.bus-results-page .bus-state-panel b { color: var(--br-navy); font-size: 14px; }
+.bus-results-page .bus-state-panel p { max-width: 460px; margin: 9px auto 18px; color: var(--br-muted); font-size: 12px; line-height: 1.7; }
+.bus-results-page .bus-state-error { border-color: #ffd1ce; background: #fffafa; }
+.bus-results-page .bus-empty-symbol { display: inline-grid; place-items: center; width: 60px; height: 60px; border-radius: 19px; background: #edf4ff; color: var(--br-blue); font-size: 36px; }
+.bus-results-page .bus-spinner { display: block; width: 30px; height: 30px; margin: 0 auto 15px; border: 3px solid #dbe8ff; border-top-color: var(--br-blue); border-radius: 50%; animation: br-spin .75s linear infinite; }
+@keyframes br-spin { to { transform: rotate(360deg); } }
+.bus-results-page .bus-pagination { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 24px 0 0; color: #6f8098; font-size: 12px; }
+.bus-results-page .bus-pagination button { min-height: 39px; padding: 0 14px; border: 1px solid #dce5f1; border-radius: 10px; background: #fff; color: #34506f; font-size: 12px; font-weight: 750; }
+.bus-results-page .bus-pagination button:not(:disabled):hover { border-color: #a9c7fa; background: #f3f8ff; color: var(--br-blue); }
+.bus-results-page .bus-pagination button:disabled { opacity: .45; cursor: not-allowed; }
+.bus-results-page .bus-footer { padding: 25px 20px; border-top: 1px solid #e5ebf3; background: #fff; color: #8290a4; text-align: center; font-size: 11px; }
+@media (max-width: 1000px) {
+  .bus-results-page .bus-header { gap: 24px; }
+  .bus-results-page .bus-nav { gap: 17px; }
+  .bus-results-page .bus-results-layout { grid-template-columns: 245px minmax(0,1fr); gap: 15px; }
+  .bus-results-page .bus-filter-panel { padding: 17px; }
+  .bus-results-page .bus-trip-card { padding: 18px; }
+  .bus-results-page .bus-trip-route { grid-template-columns: minmax(0,1fr) 105px minmax(0,1fr); gap: 9px; }
+  .bus-results-page .bus-trip-stop strong { font-size: 24px; }
+  .bus-results-page .bus-trip-card-bottom { align-items: flex-start; flex-direction: column; }
+  .bus-results-page .bus-trip-price { width: 100%; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 15px; }
+  .bus-results-page .bus-trip-price small { grid-column: 1; }
+  .bus-results-page .bus-trip-price strong { grid-column: 1; }
+  .bus-results-page .bus-trip-price .bus-button { grid-column: 2; grid-row: 1 / span 2; }
+}
+@media (max-width: 720px) {
+  .bus-results-page .bus-header { min-height: auto; padding: 13px 18px; flex-wrap: wrap; gap: 12px 18px; }
+  .bus-results-page .bus-brand-mark { width: 38px; height: 38px; }
+  .bus-results-page .bus-nav { order: 3; width: 100%; height: 39px; gap: 22px; overflow: auto; }
+  .bus-results-page .bus-nav a { flex: 0 0 auto; font-size: 12px; }
+  .bus-results-page .bus-header-actions { margin-left: auto; }
+  .bus-results-page .bus-results-main { width: calc(100% - 28px); margin-top: 20px; }
+  .bus-results-page .bus-results-heading { align-items: flex-start; flex-direction: column; gap: 15px; }
+  .bus-results-page .bus-results-heading h1 { font-size: 28px; }
+  .bus-results-page .bus-result-count { width: 100%; min-height: 60px; }
+  .bus-results-page .bus-results-layout { grid-template-columns: minmax(0,1fr); }
+  .bus-results-page .bus-filter-panel { position: static; }
+  .bus-results-page .bus-filter-title { margin-bottom: 17px; }
+  .bus-results-page .bus-filter-panel { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start; gap: 0 12px; }
+  .bus-results-page .bus-filter-title, .bus-results-page .bus-filter-note { grid-column: 1 / -1; }
+  .bus-results-page .bus-filter-field, .bus-results-page .bus-price-filter { margin-bottom: 13px; }
+  .bus-results-page .bus-trip-card { padding: 17px 15px; }
+  .bus-results-page .bus-trip-card-top { margin-bottom: 18px; }
+  .bus-results-page .bus-trip-route { grid-template-columns: minmax(0,1fr) 68px minmax(0,1fr); gap: 5px; }
+  .bus-results-page .bus-trip-stop strong { font-size: 22px; }
+  .bus-results-page .bus-trip-stop b { font-size: 11px; }
+  .bus-results-page .bus-trip-stop small { font-size: 10px; }
+  .bus-results-page .bus-trip-duration small { font-size: 9px; }
+  .bus-results-page .bus-route-track span { width: 22px; height: 22px; margin: 0 2px; }
+  .bus-results-page .bus-trip-meta { gap: 8px 11px; }
+  .bus-results-page .bus-trip-price { grid-template-columns: minmax(0,1fr) auto; }
+  .bus-results-page .bus-trip-price strong { font-size: 20px; }
+  .bus-results-page .bus-trip-price .bus-button { min-width: 118px; padding: 0 10px; font-size: 12px; }
+}
+@media (max-width: 390px) {
+  .bus-results-page .bus-filter-panel { grid-template-columns: minmax(0,1fr); }
+  .bus-results-page .bus-filter-title, .bus-results-page .bus-filter-note { grid-column: 1; }
+  .bus-results-page .bus-trip-route { grid-template-columns: minmax(0,1fr) 50px minmax(0,1fr); }
+  .bus-results-page .bus-trip-stop strong { font-size: 19px; }
+  .bus-results-page .bus-trip-price { grid-template-columns: minmax(0,1fr); }
+  .bus-results-page .bus-trip-price .bus-button { grid-column: 1; grid-row: auto; width: 100%; }
+}
